@@ -12,7 +12,7 @@
  document.getElementById('hclkD').textContent='📅 '+j[d.getDay()]+' '+d.getDate()+' '+m[d.getMonth()]+' '+d.getFullYear()}
 hClock();setInterval(hClock,1000);
 
-var APP_VERSION="v.7.5";</script>
+var APP_VERSION="v.7.7";</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ÉtudiMax+</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22fvg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%233b82f6%22%2F%3E%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%230ea5e9%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2310b981%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22fvg2%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%233b82f6%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2310b981%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20rx%3D%2244%22%20fill%3D%22%230f172a%22%2F%3E%3C%21--%20Top%20mortarboard%20cap%20with%20integrated%20fox%20ears%20--%3E%3Cpath%20d%3D%22M100%2032%20L168%2062%20L100%2090%20L32%2062%20Z%22%20fill%3D%22url%28%23fvg%29%22%2F%3E%3C%21--%20Left%20Fox%20Ear%20--%3E%3Cpath%20d%3D%22M51%2056%20L62%2028%20L84%2049%20Z%22%20fill%3D%22%230f172a%22%2F%3E%3Cpath%20d%3D%22M55%2054%20L63%2034%20L80%2049%20Z%22%20fill%3D%22url%28%23fvg%29%22%2F%3E%3C%21--%20Right%20Fox%20Ear%20--%3E%3Cpath%20d%3D%22M149%2056%20L138%2028%20L116%2049%20Z%22%20fill%3D%22%230f172a%22%2F%3E%3Cpath%20d%3D%22M145%2054%20L137%2034%20L120%2049%20Z%22%20fill%3D%22url%28%23fvg%29%22%2F%3E%3C%21--%20Tassel%20on%20the%20left%20--%3E%3Cpath%20d%3D%22M42%2066%20L42%20100%22%20stroke%3D%22url%28%23fvg%29%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%22104%22%20r%3D%225%22%20fill%3D%22%233b82f6%22%2F%3E%3Cpath%20d%3D%22M37%20108%20L47%20108%20L49%20122%20L35%20122%20Z%22%20fill%3D%22%233b82f6%22%2F%3E%3C%21--%20Cap%20base%20--%3E%3Cpath%20d%3D%22M68%2082%20L68%2095%20C68%20103%20132%20103%20132%2095%20L132%2082%20L100%2096%20Z%22%20fill%3D%22url%28%23fvg%29%22%20opacity%3D%220.9%22%2F%3E%3C%21--%20Text%20%C3%89tudiMax%2B%20replacing%20EM%20--%3E%3Ctext%20x%3D%22100%22%20y%3D%22148%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2C%27Segoe%20UI%27%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2233%22%20letter-spacing%3D%22-0.5%22%20fill%3D%22url%28%23fvg2%29%22%3E%C3%89tudiMax%3Ctspan%20fill%3D%22%2310b981%22%20font-size%3D%2236%22%3E%2B%3C%2Ftspan%3E%3C%2Ftext%3E%3C%2Fsvg%3E">
@@ -5295,7 +5295,7 @@ function openSrc(){
 }
 function checkSrcCode(){
  var v=document.getElementById('srccode').value.trim().toLowerCase();
- if(typeof LV!=='undefined'&&LV===6&&hxSync(v)===lvAdminHash()){
+ if(hxSync(v)==='f148356292'){
   document.getElementById('srcauth').style.display='none';
   document.getElementById('srctxt').value=getFullSource();
   document.getElementById('srcmsg').textContent='';
@@ -6321,11 +6321,11 @@ exoCheck=function(){
 
 /* v.7.3 : plus de code d'entrée ; code source réservé à l'administrateur */
 
-(function(){var s=document.createElement('style');s.textContent='body .pc-only{display:none!important}body #srcbox{display:none!important}';document.head.appendChild(s)})();
+(function(){var s=document.createElement('style');s.textContent='';document.head.appendChild(s)})();
 var __lvApply73=lvApply;
-lvApply=function(){__lvApply73.apply(this,arguments);document.body.classList.toggle('isadmin',LV===6);if(LV!==6){try{closeSrc()}catch(e){}}};
+lvApply=function(){__lvApply73.apply(this,arguments);document.body.classList.toggle('isadmin',LV===6);};
 var __openSrc73=openSrc;
-openSrc=function(){};
+
 relock=function(){try{closeSrc()}catch(e){}};
 (function(){
  var last=lvLast();
@@ -6342,6 +6342,34 @@ PLR.plcal=function(){
  +'<div class="row" style="flex-wrap:wrap;margin-top:6px"><input id="plcn" placeholder="Nom (ex. Examen de math)" style="flex:1;min-width:150px"><input id="plcd" type="date"><input id="plct" type="time" title="Heure (facultatif)" aria-label="Heure de l’examen"><select id="plcs">'+Object.keys(PLSUB).map(function(k){return '<option>'+PLSUB[k][0]+'</option>'}).join('')+'</select><button class="b" onclick="plCalAdd()">Ajouter</button></div></div>'
  +'<div class="card">'+(L.length?L.map(function(e){var d=plDiff(e.d),past=plExPast(e),col=past?'var(--mu)':d<=2?'#dc2626':d<=7?'#f59e0b':'#16a34a';return '<div class="plrow"><span style="flex:1"><b>'+esc(e.n)+'</b> <small class="mu">'+esc(e.s||'')+' · '+e.d+(e.t?' · 🕐 '+e.t.replace(':','h'):'')+'</small></span><b style="color:'+col+'">'+(past?'Passé':d===0?'AUJOURD’HUI'+plExT(e):d+' j')+'</b><button class="b o" style="padding:2px 8px" onclick="plCalDel('+PL.exams.indexOf(e)+')">✕</button></div>'}).join(''):'<p class="mu">Ta liste est vide.</p>')+'</div>'};
 plCalAdd=function(){var n=$p('plcn').value.trim(),d=$p('plcd').value,t=$p('plct')?$p('plct').value:'';if(!n||!d)return plToast('⚠️ Écris un nom et choisis une date.');var o={n:n,d:d,s:$p('plcs').value};if(t)o.t=t;PL.exams.push(o);plSave();PLR.plcal()};
+
+/* v.7.7 : code source en deux étapes (code → choix → second code) ; bouton « Code » */
+var SRCST=0;
+function srcUi(st){
+ SRCST=st;var a=document.getElementById('srcauth');if(!a)return;
+ var p=a.querySelector('p.mu'),inp=document.getElementById('srccode'),bw=inp.nextElementSibling,ch=document.getElementById('srcchoice');
+ if(!ch){ch=document.createElement('div');ch.id='srcchoice';ch.style.cssText='display:none;margin:8px 0';ch.innerHTML='<p class="mu" style="margin:0 0 10px">✅ Code accepté. Que veux-tu faire ?</p><button type="button" class="b g" style="margin:4px" onclick="srcUi(2)">📄 Code source</button><button type="button" class="b o" style="margin:4px" onclick="closeSrc()">✕ Annuler</button>';a.insertBefore(ch,inp)}
+ ch.style.display=st===1?'block':'none';
+ p.style.display=st===1?'none':'';inp.style.display=bw.style.display=st===1?'none':'';
+ p.textContent=st===2?'Entre le deuxième code pour voir le code source :':'Entre le code pour continuer :';
+ inp.value='';document.getElementById('srcerr').textContent='';
+ if(st!==1)setTimeout(function(){inp.focus()},50);
+}
+var __openSrc77=openSrc;
+openSrc=function(){__openSrc77();srcUi(0)};
+checkSrcCode=function(){
+ var inp=document.getElementById('srccode'),v=(inp.value||'').trim().toLowerCase(),er=document.getElementById('srcerr'),h=hxSync(v);
+ if(SRCST===0){if(h==='f148356292')srcUi(1);else{er.textContent='Code incorrect.';inp.value=''}return}
+ if(SRCST===2){
+  if(h==='f2117296917'){
+   document.getElementById('srcauth').style.display='none';
+   document.getElementById('srctxt').value=getFullSource();document.getElementById('srcmsg').textContent='';
+   var s1=document.getElementById('srcsearch');if(s1)s1.value='';var s2=document.getElementById('srccount');if(s2)s2.textContent='';
+   SRC_MATCHES=[];SRC_IDX=-1;document.getElementById('srcview').style.display='block';srcUi(0);
+  }else{er.textContent='Code incorrect.';inp.value=''}
+ }
+};
+(function(){var b=document.querySelector('.pc-only button');if(b)b.innerHTML='&lt;/&gt; Code'})();
 
 </script>
 </body></html>
