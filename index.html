@@ -12,7 +12,7 @@
  document.getElementById('hclkD').textContent='📅 '+j[d.getDay()]+' '+d.getDate()+' '+m[d.getMonth()]+' '+d.getFullYear()}
 hClock();setInterval(hClock,1000);
 
-var APP_VERSION="v.7.8";</script>
+var APP_VERSION="v.8.3";</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ÉtudiMax+</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22fvg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%233b82f6%22%2F%3E%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%230ea5e9%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2310b981%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22fvg2%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%233b82f6%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2310b981%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20rx%3D%2244%22%20fill%3D%22%230f172a%22%2F%3E%3C%21--%20Top%20mortarboard%20cap%20with%20integrated%20fox%20ears%20--%3E%3Cpath%20d%3D%22M100%2032%20L168%2062%20L100%2090%20L32%2062%20Z%22%20fill%3D%22url%28%23fvg%29%22%2F%3E%3C%21--%20Left%20Fox%20Ear%20--%3E%3Cpath%20d%3D%22M51%2056%20L62%2028%20L84%2049%20Z%22%20fill%3D%22%230f172a%22%2F%3E%3Cpath%20d%3D%22M55%2054%20L63%2034%20L80%2049%20Z%22%20fill%3D%22url%28%23fvg%29%22%2F%3E%3C%21--%20Right%20Fox%20Ear%20--%3E%3Cpath%20d%3D%22M149%2056%20L138%2028%20L116%2049%20Z%22%20fill%3D%22%230f172a%22%2F%3E%3Cpath%20d%3D%22M145%2054%20L137%2034%20L120%2049%20Z%22%20fill%3D%22url%28%23fvg%29%22%2F%3E%3C%21--%20Tassel%20on%20the%20left%20--%3E%3Cpath%20d%3D%22M42%2066%20L42%20100%22%20stroke%3D%22url%28%23fvg%29%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%22104%22%20r%3D%225%22%20fill%3D%22%233b82f6%22%2F%3E%3Cpath%20d%3D%22M37%20108%20L47%20108%20L49%20122%20L35%20122%20Z%22%20fill%3D%22%233b82f6%22%2F%3E%3C%21--%20Cap%20base%20--%3E%3Cpath%20d%3D%22M68%2082%20L68%2095%20C68%20103%20132%20103%20132%2095%20L132%2082%20L100%2096%20Z%22%20fill%3D%22url%28%23fvg%29%22%20opacity%3D%220.9%22%2F%3E%3C%21--%20Text%20%C3%89tudiMax%2B%20replacing%20EM%20--%3E%3Ctext%20x%3D%22100%22%20y%3D%22148%22%20text-anchor%3D%22middle%22%20font-family%3D%22system-ui%2C-apple-system%2C%27Segoe%20UI%27%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2233%22%20letter-spacing%3D%22-0.5%22%20fill%3D%22url%28%23fvg2%29%22%3E%C3%89tudiMax%3Ctspan%20fill%3D%22%2310b981%22%20font-size%3D%2236%22%3E%2B%3C%2Ftspan%3E%3C%2Ftext%3E%3C%2Fsvg%3E">
@@ -988,6 +988,11 @@ html[data-pt="minuit"] body,html[data-pt="minuit"] body[data-s]{--h1:#4c1d95;--h
 #calc details>summary{list-style:none}
 
 @media(max-width:480px){#calbtn .tml{display:none}#calbtn{padding:6px 10px!important;font-size:16px!important}#lvchip{padding:6px 9px!important;font-size:12px!important}}
+body[data-s="ccq"]{--h1:#0f766e;--h2:#14b8a6}body[data-s="ccq"] #ttl::before{content:"🏛️ "}
+@media(max-width:560px){header{gap:5px!important}header h1{font-size:17px!important;min-width:0;flex:0 1 auto}header button{padding:5px 7px!important}#wxhead{font-size:12px!important;padding:5px 7px!important}header svg.max{width:34px!important;height:34px!important}}
+@media(max-width:560px){body[data-s]:not([data-s=""]) #wxhead{display:none!important}}
+header h1{flex:0 1 auto!important}#wxhead{margin-right:auto}
+@media(max-width:480px){header svg.max{display:none!important}header h1{white-space:nowrap}}
 @media(max-width:560px){.pc-only{display:none!important}}
 #aipick,#iamain button[onclick="showPick()"],#cfgbtn{display:none!important}
 #m2,button[aria-label="Joindre une photo"]{display:none!important}
@@ -1010,7 +1015,7 @@ html[data-pt="minuit"] body,html[data-pt="minuit"] body[data-s]{--h1:#4c1d95;--h
 <!-- ==========================================================================
      BLOC HTML 2 : EN-TÊTE PRINCIPAL
      ========================================================================== -->
-<header><button class="back" id="back" onclick="back()" aria-label="Retour" style="display: none;">←</button><h1 id="ttl">ÉtudiMax+</h1><button type="button" id="tmbtn" onclick="go('timer')" title="Minuteur d’étude" aria-label="Minuteur d’étude" style="flex:none;background:rgba(255,255,255,.22);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;font-weight:600;cursor:pointer">⏱️<span class="tml"> Minuteur</span></button><button type="button" id="calbtn" onclick="go('plcal')" title="Calendrier d’examens" aria-label="Calendrier d’examens" style="flex:none;background:rgba(255,255,255,.22);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;font-weight:600;cursor:pointer">📅<span class="tml"> Examens</span></button><div class="pc-only" style="align-items:center"><button type="button" onclick="openSrc()" style="background:rgba(255,255,255,.22);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;font-weight:600;cursor:pointer">&lt;/&gt; Code source</button></div><svg class="max" width="44" height="44" role="img" aria-label="Logo ÉtudiMax+" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><linearGradient id="hdg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3b82f6"/><stop offset="50%" stop-color="#0ea5e9"/><stop offset="100%" stop-color="#10b981"/></linearGradient><linearGradient id="hdg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#10b981"/></linearGradient></defs><rect width="200" height="200" rx="44" fill="#0f172a"/><!-- Top mortarboard cap with integrated fox ears --><path d="M100 32 L168 62 L100 90 L32 62 Z" fill="url(#hdg)"/><!-- Left Fox Ear --><path d="M51 56 L62 28 L84 49 Z" fill="#0f172a"/><path d="M55 54 L63 34 L80 49 Z" fill="url(#hdg)"/><!-- Right Fox Ear --><path d="M149 56 L138 28 L116 49 Z" fill="#0f172a"/><path d="M145 54 L137 34 L120 49 Z" fill="url(#hdg)"/><!-- Tassel on the left --><path d="M42 66 L42 100" stroke="url(#hdg)" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="104" r="5" fill="#3b82f6"/><path d="M37 108 L47 108 L49 122 L35 122 Z" fill="#3b82f6"/><!-- Cap base --><path d="M68 82 L68 95 C68 103 132 103 132 95 L132 82 L100 96 Z" fill="url(#hdg)" opacity="0.9"/><!-- Text ÉtudiMax+ replacing EM --><text x="100" y="148" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-weight="900" font-size="33" letter-spacing="-0.5" fill="url(#hdg2)">ÉtudiMax<tspan fill="#10b981" font-size="36">+</tspan></text></svg></header>
+<header><button class="back" id="back" onclick="back()" aria-label="Retour" style="display: none;">←</button><h1 id="ttl">ÉtudiMax+</h1><button type="button" id="wxhead" title="Température dehors" style="flex:none;background:rgba(255,255,255,.22);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 10px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap">🌡️ Météo</button><button type="button" id="tmbtn" onclick="go('timer')" title="Minuteur d’étude" aria-label="Minuteur d’étude" style="flex:none;background:rgba(255,255,255,.22);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;font-weight:600;cursor:pointer">⏱️<span class="tml"> Minuteur</span></button><button type="button" id="calbtn" onclick="go('plcal')" title="Calendrier d’examens" aria-label="Calendrier d’examens" style="flex:none;background:rgba(255,255,255,.22);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;font-weight:600;cursor:pointer">📅<span class="tml"> Examens</span></button><div class="pc-only" style="align-items:center"><button type="button" onclick="openSrc()" style="background:rgba(255,255,255,.22);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;font-weight:600;cursor:pointer">&lt;/&gt; Code source</button></div><svg class="max" width="44" height="44" role="img" aria-label="Logo ÉtudiMax+" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><linearGradient id="hdg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3b82f6"/><stop offset="50%" stop-color="#0ea5e9"/><stop offset="100%" stop-color="#10b981"/></linearGradient><linearGradient id="hdg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#10b981"/></linearGradient></defs><rect width="200" height="200" rx="44" fill="#0f172a"/><!-- Top mortarboard cap with integrated fox ears --><path d="M100 32 L168 62 L100 90 L32 62 Z" fill="url(#hdg)"/><!-- Left Fox Ear --><path d="M51 56 L62 28 L84 49 Z" fill="#0f172a"/><path d="M55 54 L63 34 L80 49 Z" fill="url(#hdg)"/><!-- Right Fox Ear --><path d="M149 56 L138 28 L116 49 Z" fill="#0f172a"/><path d="M145 54 L137 34 L120 49 Z" fill="url(#hdg)"/><!-- Tassel on the left --><path d="M42 66 L42 100" stroke="url(#hdg)" stroke-width="5" stroke-linecap="round"/><circle cx="42" cy="104" r="5" fill="#3b82f6"/><path d="M37 108 L47 108 L49 122 L35 122 Z" fill="#3b82f6"/><!-- Cap base --><path d="M68 82 L68 95 C68 103 132 103 132 95 L132 82 L100 96 Z" fill="url(#hdg)" opacity="0.9"/><!-- Text ÉtudiMax+ replacing EM --><text x="100" y="148" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-weight="900" font-size="33" letter-spacing="-0.5" fill="url(#hdg2)">ÉtudiMax<tspan fill="#10b981" font-size="36">+</tspan></text></svg></header>
 <main>
 
 
@@ -1023,9 +1028,11 @@ html[data-pt="minuit"] body,html[data-pt="minuit"] body[data-s]{--h1:#4c1d95;--h
 <button class="tile" style="--c:#7c3aed;padding:36px 12px;font-size:20px" onclick="go('scihome')"><span style="font-size:54px">🔬</span>Mes notes scientifiques</button>
 <button class="tile" style="--c:#0284c7;padding:36px 12px;font-size:20px" onclick="go('enhome')"><span style="font-size:54px">🇺🇸</span>Anglais<small class="subfr">English</small></button>
 <button class="tile" style="--c:#d97706;padding:36px 12px;font-size:20px" onclick="go('hghome')"><span style="font-size:54px">🌍</span>Histoire et Géo</button>
+<button class="tile" style="--c:#0f766e;padding:36px 12px;font-size:20px" onclick="go('ccqhome')"><span style="font-size:54px">🏛️</span>CCQ<small class="subfr">Culture et citoyenneté québécoise</small></button>
 </div>
+<button type="button" class="b o" id="demobtn" style="width:100%;margin:8px 0 4px;padding:12px;font-size:16px" onclick="go('demo')">🎓 Présentation <small style="opacity:.85">· découvrir ÉtudiMax+ en 1 minute</small></button>
 <button type="button" class="b g" id="plusbtn" style="width:100%;margin:12px 0 4px;padding:14px;font-size:17px" onclick="go('plus')">⭐ Outils+ <small style="opacity:.85">· cartes mémoire, examens, jeux, devoirs…</small></button>
-<div class="chips"><span>🧮 6 outils de math</span><span>📚 4 outils de français</span><span>🔬 Notes scientifiques</span><span>🇺🇸 Anglais &amp; verbes</span><span>🌍 Histoire &amp; géo</span><span>🤖 Mini-Max, l’IA intégrée</span></div>
+<div class="chips"><span>🧮 6 outils de math</span><span>📚 4 outils de français</span><span>🔬 Notes scientifiques</span><span>🇺🇸 Anglais &amp; verbes</span><span>🌍 Histoire &amp; géo</span><span>🏛️ CCQ</span><span>🤖 Mini-Max, l’IA intégrée</span></div>
 <div class="card" id="instcard" style="display:none;text-align:center"><button type="button" class="b g" id="instbtn" style="font-size:16px;padding:12px 18px" onclick="instClick()">💻 Installer ÉtudiMax+ comme application</button><p class="mu" id="instmsg" style="margin:8px 0 0">ÉtudiMax+ s’ouvrira dans sa propre fenêtre, avec son icône, sans passer par Claude. L’IA marche toujours sans clé.</p></div>
 <div class="card quote"><small>✨ Pensée du jour</small><p id="quote">Relire à voix haute, c’est le secret des bons textes. 🎤</p></div>
 <div class="deco"><i>✏️</i><i>📐</i><i>📖</i><i>🧮</i><i>📏</i><i>✍️</i></div>
@@ -1347,6 +1354,40 @@ html[data-pt="minuit"] body,html[data-pt="minuit"] body[data-s]{--h1:#4c1d95;--h
 <button class="b g" onclick="addR('hgrap')">+ Ajouter un rappel</button>
 </div>
 
+
+  <!-- BLOC HTML 7c : MATIÈRE — CCQ -->
+  <div class="sec" id="ccqhome">
+<div class="card" style="text-align:center"><b>Culture et citoyenneté québécoise 🏛️</b><small class="subfr">Choisis un outil ci-dessous.</small></div>
+<div class="grid">
+<button class="tile" style="--c:#0f766e" onclick="go('ccqnotes')"><span>📖</span>Notes par niveau<small class="subfr">Thèmes et concepts</small></button>
+<button class="tile" style="--c:#dc2626" onclick="go('ccqquiz')"><span>🎯</span>Quiz<small class="subfr">Teste-toi !</small></button>
+<button class="tile" style="--c:#8b5cf6" onclick="go('ccqrap')"><span>📝</span>Rappels</button>
+<button class="tile" style="--c:#0ea5e9" onclick="go('ia','ccq')"><span>🤖</span>I.A</button>
+<button class="tile" style="--c:#ef4444" onclick="go('plexam')"><span>📝</span>Mode examen</button>
+</div>
+<div class="chips"><span>📖 Thèmes du programme</span><span>🎯 Quiz adapté à ton niveau</span><span>🤖 Mini-Max</span></div>
+<div class="deco"><i>⚜️</i><i>🤝</i><i>🗳️</i><i>⚖️</i><i>🍁</i><i>💬</i></div>
+</div>
+
+<div class="sec" id="ccqnotes">
+<div class="card"><b style="font-size:17px">📖 Notes CCQ</b>
+<select id="ccqnsel" style="width:100%;margin:8px 0" onchange="ccqNotes(this.value)"></select>
+<small class="mu">Résumé général du programme, écrit pour t’aider à réviser. Ton enseignant(e) a le dernier mot sur la matière.</small></div>
+<div id="ccqnbody"></div>
+</div>
+
+<div class="sec" id="ccqquiz">
+<div class="card"><b style="font-size:17px">🎯 Quiz CCQ</b><div id="ccqqarea" style="margin-top:8px"></div></div>
+</div>
+
+<div class="sec" id="ccqrap">
+<div class="card mu">Tes rappels de CCQ sont modifiables. Ils sont sauvegardés sur cet appareil.</div>
+<div id="rl6"></div>
+<button class="b g" onclick="addR('ccqrap')">+ Ajouter un rappel</button>
+</div>
+
+<div class="sec" id="demo"><div id="demobody"></div></div>
+
   <!-- BLOC HTML 8 : ASSISTANT IA (CLAUDE / GEMINI / LOCAL / MÉDIA) -->
   <div class="sec" id="ia">
 <div id="aipick" class="card" style="text-align:center"><b style="font-size:18px">🤖 Avec quelle IA veux-tu parler ?</b><p class="mu" style="margin:6px 0 12px">Tu pourras changer quand tu veux.</p><div class="row" style="justify-content:center;gap:12px"><button type="button" class="b g" style="padding:16px 22px;font-size:16px" onclick="pickAI('gemini')">✨ Gemini<br><span style="font-size:12px;font-weight:normal">gratuit · de Google</span><br><span id="pk-g" style="font-size:12px"></span></button><button type="button" class="b o" style="padding:16px 22px;font-size:16px" onclick="pickAI('claude')">🤖 Claude<br><span style="font-size:12px;font-weight:normal">d’Anthropic</span><br><span id="pk-c" style="font-size:12px"></span></button><button type="button" class="b o" style="padding:16px 22px;font-size:16px" onclick="pickAI('solver')">🧠 Mini-Max<br><span style="font-size:12px;font-weight:normal">sans clé · maths, dates, géo</span><br><span id="pk-l" style="font-size:12px"></span></button></div></div>
@@ -1397,12 +1438,12 @@ html[data-pt="minuit"] body,html[data-pt="minuit"] body[data-s]{--h1:#4c1d95;--h
 // BLOC 1 : NAVIGATION, UTILITAIRES & SAUVEGARDE LOCALE (1-nav-storage.js)
 // ==========================================================================
 
-var TITLES={enhome:"English · Anglais",enverbs:"Verbs · Verbes",endico:"Dictionary · Dictionnaire",enrap:"Reminders · Rappels d'anglais",scihome:"Mes notes scientifiques",sav:"À faire en sciences",snt:"Notes scientifiques",srap:"Rappels de sciences",hghome:"Histoire et Géo",hist:"Histoire",geo:"Géographie",hgquiz:"Quiz d’histoire et de géo",carte:"Carte du monde",hgrap:"Rappels d’histoire et de géo",start:"ÉtudiMax+",fhome:"Français",lec:"Lecture",ecr:"Écriture",frap:"Rappels de français",home:"Math",caisse:"Caisse enregistreuse",calc:"Calcul",mes:"Mesures",corr:"Exercices",rap:"Rappels",ia:"Assistant IA",dico:"Dictionnaire",timer:"Minuteur d’étude"};
-var CUR='start',PAR={timer:'start',home:'start',fhome:'start',scihome:'start',enhome:'start',caisse:'home',calc:'home',mes:'home',corr:'home',rap:'home',lec:'fhome',ecr:'fhome',frap:'fhome',dico:'fhome',sav:'scihome',snt:'scihome',srap:'scihome',hghome:'start',hist:'hghome',geo:'hghome',hgquiz:'hghome',carte:'hghome',hgrap:'hghome',enverbs:'enhome',endico:'enhome',enrap:'enhome'};
-var TH={fr:['fhome','lec','ecr','frap','dico'],sci:['scihome','sav','snt','srap'],en:['enhome','enverbs','endico','enrap'],hg:['hghome','hist','geo','hgquiz','carte','hgrap']};
-function subj(id){if(id==='start'||id==='timer')return '';if(id==='ia')return SUBJ;if(TH.fr.indexOf(id)>=0)return 'fr';if(TH.sci.indexOf(id)>=0)return 'sci';if(TH.en.indexOf(id)>=0)return 'en';if(TH.hg.indexOf(id)>=0)return 'hg';return 'math'}
-function back(){go(CUR==='ia'?{fr:'fhome',sci:'scihome',en:'enhome',hg:'hghome',math:'home'}[SUBJ]:PAR[CUR])}
-var AI={hg:['d’histoire et de géographie','Ex. : Pourquoi la Confédération a-t-elle eu lieu en 1867 ?'],math:['de maths','Ex. : Comment résoudre 50 − (−10) ?'],fr:['de français','Ex. : Comment accorder le participe passé ?'],sci:['de sciences','Ex. : Comment utiliser la loi d’Ohm ?'],en:['in English (d’anglais)','Ex. : How do I use the present perfect? / Comment utiliser le futur ?']};
+var TITLES={enhome:"English · Anglais",enverbs:"Verbs · Verbes",endico:"Dictionary · Dictionnaire",enrap:"Reminders · Rappels d'anglais",scihome:"Mes notes scientifiques",sav:"À faire en sciences",snt:"Notes scientifiques",srap:"Rappels de sciences",hghome:"Histoire et Géo",hist:"Histoire",geo:"Géographie",hgquiz:"Quiz d’histoire et de géo",carte:"Carte du monde",hgrap:"Rappels d’histoire et de géo",ccqhome:"CCQ",demo:"Présentation",ccqnotes:"Notes CCQ",ccqquiz:"Quiz CCQ",ccqrap:"Rappels de CCQ",start:"ÉtudiMax+",fhome:"Français",lec:"Lecture",ecr:"Écriture",frap:"Rappels de français",home:"Math",caisse:"Caisse enregistreuse",calc:"Calcul",mes:"Mesures",corr:"Exercices",rap:"Rappels",ia:"Assistant IA",dico:"Dictionnaire",timer:"Minuteur d’étude"};
+var CUR='start',PAR={timer:'start',home:'start',fhome:'start',scihome:'start',enhome:'start',caisse:'home',calc:'home',mes:'home',corr:'home',rap:'home',lec:'fhome',ecr:'fhome',frap:'fhome',dico:'fhome',sav:'scihome',snt:'scihome',srap:'scihome',hghome:'start',hist:'hghome',geo:'hghome',hgquiz:'hghome',carte:'hghome',hgrap:'hghome',ccqhome:'start',demo:'start',ccqnotes:'ccqhome',ccqquiz:'ccqhome',ccqrap:'ccqhome',enverbs:'enhome',endico:'enhome',enrap:'enhome'};
+var TH={fr:['fhome','lec','ecr','frap','dico'],sci:['scihome','sav','snt','srap'],en:['enhome','enverbs','endico','enrap'],hg:['hghome','hist','geo','hgquiz','carte','hgrap'],ccq:['ccqhome','ccqnotes','ccqquiz','ccqrap']};
+function subj(id){if(id==='start'||id==='timer'||id==='demo')return '';if(id==='ia')return SUBJ;if(TH.fr.indexOf(id)>=0)return 'fr';if(TH.sci.indexOf(id)>=0)return 'sci';if(TH.en.indexOf(id)>=0)return 'en';if(TH.hg.indexOf(id)>=0)return 'hg';if(TH.ccq.indexOf(id)>=0)return 'ccq';return 'math'}
+function back(){go(CUR==='ia'?{fr:'fhome',sci:'scihome',en:'enhome',hg:'hghome',ccq:'ccqhome',math:'home'}[SUBJ]:PAR[CUR])}
+var AI={ccq:['de culture et citoyenneté québécoise (CCQ)','Ex. : C’est quoi la solidarité sociale ?'],hg:['d’histoire et de géographie','Ex. : Pourquoi la Confédération a-t-elle eu lieu en 1867 ?'],math:['de maths','Ex. : Comment résoudre 50 − (−10) ?'],fr:['de français','Ex. : Comment accorder le participe passé ?'],sci:['de sciences','Ex. : Comment utiliser la loi d’Ohm ?'],en:['in English (d’anglais)','Ex. : How do I use the present perfect? / Comment utiliser le futur ?']};
 function go(id,sj){
  if(id==='ia'){var n=sj||'math';if(n!==SUBJ){SUBJ=n;H=[];document.getElementById('chat').innerHTML=''}
   setIntro();
@@ -1425,12 +1466,13 @@ var DEFS=["Démarche scientifique : question → hypothèse → expérience → 
 var DEFF=["Participe passé avec être : il s’accorde avec le sujet", "Participe passé avec avoir : il s’accorde avec le COD placé avant le verbe", "Infinitif ou participe ? Remplace par vendre/vendu : « vendre » → -er, « vendu » → -é", "Homophones : a/à · on/ont · son/sont · ces/ses · et/est · ou/où · leur/leurs", "Futur : -rai · Conditionnel : -rais (je mangerai / je mangerais)", "Impératif : pas de s avec les verbes en -er à la 2e personne du singulier (mange, parle)", "Marqueurs de relation : addition (de plus) · opposition (cependant, pourtant) · cause (car, parce que) · conséquence (donc, ainsi) · but (afin de)", "Pluriel des noms en -al : -aux (cheval → chevaux), sauf bal, carnaval, festival, récital", "Phrase de base : sujet + prédicat (+ complément de phrase facultatif)", "Virgule : après un complément de phrase placé au début, entre les éléments d’une énumération, autour d’un complément détaché"];
 var DEFE=["Simple Present : he / she / it prend un -s (she plays, he goes)","Simple Past : verbes réguliers en -ed (walked), irréguliers à apprendre (went, saw, ate)","Future : will + verbe de base (I will go) ou be going to (I am going to eat)","Present Continuous : am / is / are + verbe-ing (action en train de se passer)","Adjectifs : toujours avant le nom et invariables (a red car, two red cars)","To be (être) : I am, you are, he/she/it is, we are, you are, they are","To have (avoir) : I/you/we/they have, he/she/it has","Questions au présent : Do I/you/we/they...? · Does he/she/it...?"];
 var DEFH=["Chronologie : avant J.-C. → après J.-C. · 1 siècle = 100 ans (1534 = XVIᵉ siècle)","Nouvelle-France : Cartier (1534) → Champlain fonde Québec (1608) → conquête britannique (1759-1760)","Confédération canadienne : 1867 (Québec, Ontario, Nouveau-Brunswick, Nouvelle-Écosse)","Géographie : latitude = nord/sud (parallèles) · longitude = est/ouest (méridiens)","Les 10 provinces du Canada et leurs capitales : à connaître par cœur !"];
-var S={hgrap:DEFH.slice(),enrap:DEFE.slice(),srap:DEFS.slice(),tasks:[],notes:[],frap:DEFF.slice(),tax:15,items:JSON.parse(JSON.stringify(DEF)),rap:DEFR.slice(),mode:'direct'};
-function save(){try{localStorage.setItem(KEY,JSON.stringify({tax:S.tax,items:S.items,rap:S.rap,frap:S.frap,srap:S.srap,hgrap:S.hgrap,enrap:S.enrap,tasks:S.tasks,notes:S.notes}))}catch(e){}}
-function load(){try{var d=JSON.parse(localStorage.getItem(KEY)||'null');if(d){if(typeof d.tax==='number')S.tax=d.tax;if(d.items&&d.items.length)S.items=d.items;if(d.rap)S.rap=d.rap;if(d.frap)S.frap=d.frap;if(d.srap)S.srap=d.srap;if(d.hgrap)S.hgrap=d.hgrap;if(d.enrap)S.enrap=d.enrap;if(d.tasks)S.tasks=d.tasks;if(d.notes)S.notes=d.notes}}catch(e){}}
+var DEFCQ=['Identité = ce qui me définit et me distingue · socialisation = apprendre les façons de vivre d’un groupe','Autonomie = décider par soi-même de façon responsable · interdépendance = on a besoin des autres','Démocratie = le pouvoir appartient au peuple · ordre social = règles et institutions pour vivre ensemble','Droits et devoirs : chaque droit s’accompagne de responsabilités envers les autres','Charte des droits et libertés de la personne (Québec) : protège l’égalité et interdit la discrimination','Consentement : libre, clair et donné volontairement','Mouvement social = action collective pour défendre une cause ou changer la société','Pensée critique : vérifier plusieurs sources fiables avant de croire une information'];
+var S={ccqrap:DEFCQ.slice(),hgrap:DEFH.slice(),enrap:DEFE.slice(),srap:DEFS.slice(),tasks:[],notes:[],frap:DEFF.slice(),tax:15,items:JSON.parse(JSON.stringify(DEF)),rap:DEFR.slice(),mode:'direct'};
+function save(){try{localStorage.setItem(KEY,JSON.stringify({tax:S.tax,items:S.items,rap:S.rap,frap:S.frap,srap:S.srap,hgrap:S.hgrap,ccqrap:S.ccqrap,enrap:S.enrap,tasks:S.tasks,notes:S.notes}))}catch(e){}}
+function load(){try{var d=JSON.parse(localStorage.getItem(KEY)||'null');if(d){if(typeof d.tax==='number')S.tax=d.tax;if(d.items&&d.items.length)S.items=d.items;if(d.rap)S.rap=d.rap;if(d.frap)S.frap=d.frap;if(d.srap)S.srap=d.srap;if(d.hgrap)S.hgrap=d.hgrap;if(d.ccqrap)S.ccqrap=d.ccqrap;if(d.enrap)S.enrap=d.enrap;if(d.tasks)S.tasks=d.tasks;if(d.notes)S.notes=d.notes}}catch(e){}}
 
 /* ---- Rappels ---- */
-function renderR(k){document.getElementById({rap:'rl',frap:'rl2',srap:'rl3',enrap:'rl4',hgrap:'rl5'}[k]).innerHTML=S[k].map(function(t,i){return '<div class="card row"><textarea style="flex:1" oninput="S.'+k+'['+i+']=this.value;save()">'+esc(t)+'</textarea><button class="b o" onclick="delR(\''+k+'\','+i+')" aria-label="Supprimer">✕</button></div>'}).join('')}
+function renderR(k){document.getElementById({rap:'rl',frap:'rl2',srap:'rl3',enrap:'rl4',hgrap:'rl5',ccqrap:'rl6'}[k]).innerHTML=S[k].map(function(t,i){return '<div class="card row"><textarea style="flex:1" oninput="S.'+k+'['+i+']=this.value;save()">'+esc(t)+'</textarea><button class="b o" onclick="delR(\''+k+'\','+i+')" aria-label="Supprimer">✕</button></div>'}).join('')}
 function addR(k){S[k].push('');save();renderR(k)}
 function delR(k,i){S[k].splice(i,1);save();renderR(k)}
 
@@ -3021,7 +3063,7 @@ function resetVerbSteps(){
 
 /* ---- IA Claude (Double vérification intégrée) ---- */
 var H=[],SUBJ="math",GKEY="etudimax_claude_key";
-var SYSS={hg:"Tu es un tuteur d’histoire et de géographie sympathique pour un élève de secondaire 5 au Québec. Réponds en français, de façon claire, avec des dates et des exemples, en insistant sur l’histoire du Québec et du Canada.",en:"Tu es un tuteur d’anglais sympathique pour un élève francophone au secondaire au Québec. Explique en anglais simple avec la traduction ou les explications en français en dessous, étape par étape, avec des exemples courts.",sci:"Tu es un tuteur de sciences (science et technologie, chimie, physique) sympathique pour un élève de secondaire 5 au Québec. Réponds en français, étape par étape, avec des exemples courts et les unités.",math:"Tu es un tuteur de mathématiques sympathique pour un élève de secondaire 5 au Québec. Réponds en français, de façon claire, étape par étape, avec des exemples courts.",fr:"Tu es un tuteur de français sympathique pour un élève de secondaire 5 au Québec. Explique clairement la lecture, l’écriture, la grammaire et l’orthographe, étape par étape, avec des exemples courts."};
+var SYSS={ccq:"Tu es un tuteur de Culture et citoyenneté québécoise (CCQ) sympathique pour un élève du secondaire au Québec. Réponds en français, de façon claire, avec des exemples québécois.",hg:"Tu es un tuteur d’histoire et de géographie sympathique pour un élève de secondaire 5 au Québec. Réponds en français, de façon claire, avec des dates et des exemples, en insistant sur l’histoire du Québec et du Canada.",en:"Tu es un tuteur d’anglais sympathique pour un élève francophone au secondaire au Québec. Explique en anglais simple avec la traduction ou les explications en français en dessous, étape par étape, avec des exemples courts.",sci:"Tu es un tuteur de sciences (science et technologie, chimie, physique) sympathique pour un élève de secondaire 5 au Québec. Réponds en français, étape par étape, avec des exemples courts et les unités.",math:"Tu es un tuteur de mathématiques sympathique pour un élève de secondaire 5 au Québec. Réponds en français, de façon claire, étape par étape, avec des exemples courts.",fr:"Tu es un tuteur de français sympathique pour un élève de secondaire 5 au Québec. Explique clairement la lecture, l’écriture, la grammaire et l’orthographe, étape par étape, avec des exemples courts."};
 function getKey(){try{return localStorage.getItem(GKEY)||''}catch(e){return ''}}
 function saveKey(v){try{localStorage.setItem(GKEY,v.trim())}catch(e){}testAiStatus(false)}
 function fillAiCfg(){var sel=document.getElementById('cmodel'),L=SAMPLE?TIERS:CMODELS,mode=SAMPLE?'t':'m';if(sel&&sel.dataset.mode!==mode){sel.innerHTML='';sel.dataset.mode=mode;Object.keys(L).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=L[k];sel.appendChild(o)})}if(sel)sel.value=SAMPLE?getTier():getModel();updLocalUI();var kf=document.querySelector('.kfield');if(kf)kf.style.display=SAMPLE?'none':'';var dv=document.getElementById('dverif');if(dv)dv.checked=getDV();var gk=document.getElementById('gkey');if(gk&&document.activeElement!==gk)gk.value=getGem()}
@@ -3198,7 +3240,7 @@ function claudeErr(e){
 
 function offlineTutor(q,subj){
  var ql=q.toLowerCase();
- var pool=(subj==='math'?S.rap:(subj==='fr'?S.frap:(subj==='sci'?S.srap:(subj==='hg'?S.hgrap:S.enrap))))||[];
+ var pool=(subj==='math'?S.rap:(subj==='fr'?S.frap:(subj==='sci'?S.srap:(subj==='hg'?S.hgrap:(subj==='ccq'?S.ccqrap:S.enrap)))))||[];
  var words=ql.replace(/[^a-zàâäéèêëîïôöùûüç0-9\s]/g,' ').split(/\s+/).filter(function(w){return w.length>2});
  var best=[],i,j,sc;
  for(i=0;i<pool.length;i++){
@@ -5231,9 +5273,9 @@ function dlImg(){
 /* ---- Verrouillage ---- */
 var LK='etudimax_lock_v2',LT=null,MEM_CODE='';
 function hxSync(t){var h=5381;for(var i=0;i<t.length;i++)h=(h*33+t.charCodeAt(i))|0;return 'f'+h}
-function lget(){try{var o=JSON.parse(localStorage.getItem(LK)||'{}')||{};if(!o.h){o.h='f148356292';o.tries=0;o.until=0}return o}catch(e){return {h:hxSync(MEM_CODE),tries:0,until:0}}}
+function lget(){try{var o=JSON.parse(localStorage.getItem(LK)||'{}')||{};if(!o.h){o.h='f1';o.tries=0;o.until=0}return o}catch(e){return {h:hxSync(MEM_CODE),tries:0,until:0}}}
 function lset(o){try{localStorage.setItem(LK,JSON.stringify(o))}catch(e){}}
-function lreset(){MEM_CODE='';var o={h:'f148356292',tries:0,until:0};lset(o);clearInterval(LT);lshow();document.getElementById('le').style.color='#059669';document.getElementById('le').textContent='✓ Code réinitialisé.'}
+function lreset(){MEM_CODE='';var o={h:'f1',tries:0,until:0};lset(o);clearInterval(LT);lshow();document.getElementById('le').style.color='#059669';document.getElementById('le').textContent='✓ Code réinitialisé.'}
 function lshow(){
  var jw=document.getElementById('jswarn');if(jw)jw.style.display='none';
  var d=lget(),m=document.getElementById('lm'),a=document.getElementById('lc'),b2=document.getElementById('lc2'),bt=document.getElementById('lb'),le=document.getElementById('le');
@@ -5298,7 +5340,7 @@ function openSrc(){
 }
 function checkSrcCode(){
  var v=document.getElementById('srccode').value.trim().toLowerCase();
- if(hxSync(v)==='f148356292'){
+ if(false){
   document.getElementById('srcauth').style.display='none';
   document.getElementById('srctxt').value=getFullSource();
   document.getElementById('srcmsg').textContent='';
@@ -6346,33 +6388,6 @@ PLR.plcal=function(){
  +'<div class="card">'+(L.length?L.map(function(e){var d=plDiff(e.d),past=plExPast(e),col=past?'var(--mu)':d<=2?'#dc2626':d<=7?'#f59e0b':'#16a34a';return '<div class="plrow"><span style="flex:1"><b>'+esc(e.n)+'</b> <small class="mu">'+esc(e.s||'')+' · '+e.d+(e.t?' · 🕐 '+e.t.replace(':','h'):'')+'</small></span><b style="color:'+col+'">'+(past?'Passé':d===0?'AUJOURD’HUI'+plExT(e):d+' j')+'</b><button class="b o" style="padding:2px 8px" onclick="plCalDel('+PL.exams.indexOf(e)+')">✕</button></div>'}).join(''):'<p class="mu">Ta liste est vide.</p>')+'</div>'};
 plCalAdd=function(){var n=$p('plcn').value.trim(),d=$p('plcd').value,t=$p('plct')?$p('plct').value:'';if(!n||!d)return plToast('⚠️ Écris un nom et choisis une date.');var o={n:n,d:d,s:$p('plcs').value};if(t)o.t=t;PL.exams.push(o);plSave();PLR.plcal()};
 
-/* v.7.7 : code source en deux étapes (code → choix → second code) ; bouton « Code » */
-var SRCST=0;
-function srcUi(st){
- SRCST=st;var a=document.getElementById('srcauth');if(!a)return;
- var p=a.querySelector('p.mu'),inp=document.getElementById('srccode'),bw=inp.nextElementSibling,ch=document.getElementById('srcchoice');
- if(!ch){ch=document.createElement('div');ch.id='srcchoice';ch.style.cssText='display:none;margin:8px 0';ch.innerHTML='<p class="mu" style="margin:0 0 10px">✅ Code accepté. Que veux-tu faire ?</p><button type="button" class="b g" style="margin:4px" onclick="srcUi(2)">📄 Code source</button><button type="button" class="b o" style="margin:4px" onclick="closeSrc()">✕ Annuler</button>';a.insertBefore(ch,inp)}
- ch.style.display=st===1?'block':'none';
- p.style.display=st===1?'none':'';inp.style.display=bw.style.display=st===1?'none':'';
- p.textContent=st===2?'Entre le deuxième code pour voir le code source :':'Entre le code pour continuer :';
- inp.value='';document.getElementById('srcerr').textContent='';
- if(st!==1)setTimeout(function(){inp.focus()},50);
-}
-var __openSrc77=openSrc;
-openSrc=function(){__openSrc77();srcUi(0)};
-checkSrcCode=function(){
- var inp=document.getElementById('srccode'),v=(inp.value||'').trim().toLowerCase(),er=document.getElementById('srcerr'),h=hxSync(v);
- if(SRCST===0){if(h==='f148356292')srcUi(1);else{er.textContent='Code incorrect.';inp.value=''}return}
- if(SRCST===2){
-  if(h==='f2117296917'){
-   document.getElementById('srcauth').style.display='none';
-   document.getElementById('srctxt').value=getFullSource();document.getElementById('srcmsg').textContent='';
-   var s1=document.getElementById('srcsearch');if(s1)s1.value='';var s2=document.getElementById('srccount');if(s2)s2.textContent='';
-   SRC_MATCHES=[];SRC_IDX=-1;document.getElementById('srcview').style.display='block';srcUi(0);
-  }else{er.textContent='Code incorrect.';inp.value=''}
- }
-};
-(function(){var b=document.querySelector('.pc-only button');if(b)b.innerHTML='&lt;/&gt; Code'})();
 
 </script>
 <script>
@@ -6430,6 +6445,32 @@ function wxPick(i){var x=window.WXRES[i];wxSaveLoc({lat:x.latitude,lon:x.longitu
  wxLoad();
 })();
 var __goWx=go;go=function(id){var r=__goWx.apply(this,arguments);if(id==='home'||id==='start'){try{wxLoad()}catch(e){}}return r};
+
+</script>
+<script>
+
+/* SHA-256 synchrone + empreinte « lente » (pour les codes) */
+function sha256hex(s){
+ function R(n,x){return (x>>>n)|(x<<(32-n))}
+ var K=[],H=[],pc=0,n=2;
+ while(pc<64){var pr=true;for(var d=2;d*d<=n;d++)if(n%d===0){pr=false;break}
+  if(pr){if(pc<8)H[pc]=Math.floor((Math.pow(n,.5)%1)*4294967296)|0;K[pc]=Math.floor((Math.pow(n,1/3)%1)*4294967296)|0;pc++}n++}
+ var b=unescape(encodeURIComponent(s)),l=b.length,w=[],i,j;
+ for(i=0;i<l;i++)w[i>>2]|=b.charCodeAt(i)<<(24-(i%4)*8);
+ w[l>>2]|=0x80<<(24-(l%4)*8);w[(((l+8)>>6)+1)*16-1]=l*8;
+ for(i=0;i<w.length;i++)w[i]=w[i]|0;
+ for(i=0;i<w.length;i+=16){
+  var W=w.slice(i,i+16),a=H.slice(0);
+  for(j=16;j<64;j++){var s0=R(7,W[j-15])^R(18,W[j-15])^(W[j-15]>>>3),s1=R(17,W[j-2])^R(19,W[j-2])^(W[j-2]>>>10);W[j]=(W[j-16]+s0+W[j-7]+s1)|0}
+  for(j=0;j<64;j++){
+   var S1=R(6,a[4])^R(11,a[4])^R(25,a[4]),ch=(a[4]&a[5])^(~a[4]&a[6]),t1=(a[7]+S1+ch+K[j]+W[j])|0,S0=R(2,a[0])^R(13,a[0])^R(22,a[0]),mj=(a[0]&a[1])^(a[0]&a[2])^(a[1]&a[2]),t2=(S0+mj)|0;
+   a=[(t1+t2)|0,a[0],a[1],a[2],(a[3]+t1)|0,a[4],a[5],a[6]];
+  }
+  for(j=0;j<8;j++)H[j]=(H[j]+a[j])|0;
+ }
+ return H.map(function(x){return ('00000000'+(x>>>0).toString(16)).slice(-8)}).join('')}
+function slowHash(s){var h=sha256hex('etudimax-mx:'+s);for(var i=0;i<4000;i++)h=sha256hex(h+s);return h}
+function codeNorm(c){return String(c||'').toLowerCase().replace(/[^a-z0-9]/g,'')}
 
 </script>
 <script>
@@ -6539,13 +6580,154 @@ function sxSci(t){
  return sxFromBank(SX_SCI,'sci',t)}
 
 /* ---------- MOTEUR ---------- */
-var SXNAME={fr:'📚 Français',en:'🇺🇸 Anglais',hg:'🌍 Histoire et géo',sci:'🔬 Sciences'};
+var SXNAME={fr:'📚 Français',en:'🇺🇸 Anglais',hg:'🌍 Histoire et géo',sci:'🔬 Sciences',ccq:'🏛️ CCQ'};
 function sxOne(sub,t){
  t=t||sxTier();
  for(var i=0;i<12;i++){var q=null;try{q=sub==='fr'?sxFr(t):sub==='en'?sxEn(t):sub==='hg'?sxHg(t):sub==='sci'?sxSci(t):null}catch(e){q=null}
   if(q&&q.q&&q.c&&q.c.length>=2&&q.c.indexOf(String(q.a))>=0&&new Set(q.c).size===q.c.length)return q}
  return null}
-function sxGen(sub,n,t){var out=[],seen={},guard=0;while(out.length<n&&guard++<n*12){var s=sub==='mix'?['fr','en','hg','sci'][sxR(4)]:sub,q=sxOne(s,t);if(q&&!seen[q.q]){seen[q.q]=1;out.push(q)}}return out}
+function sxGen(sub,n,t){var out=[],seen={},guard=0;while(out.length<n&&guard++<n*12){var s=sub==='mix'?['fr','en','hg','sci','ccq'][sxR(5)]:sub,q=sxOne(s,t);if(q&&!seen[q.q]){seen[q.q]=1;out.push(q)}}return out}
+
+</script>
+<script>
+/* ======== Matière CCQ : Culture et citoyenneté québécoise (v.8.0) ======== */
+var SX_CCQ=sxBank([
+"1|Que faut-il faire pour bien vivre ensemble à l’école ?|Respecter les autres|Se moquer des autres;Crier tout le temps;Ne jamais rien partager",
+"1|Quand un ami est triste, que peux-tu faire ?|L’écouter et le consoler|L’ignorer;Rire de lui;Partir en courant",
+"1|Que veut dire « partager » ?|Donner une part de ce qu’on a|Tout garder pour soi;Cacher ses jouets;Prendre les affaires des autres",
+"1|Une émotion, c’est...|Ce qu’on ressent (joie, peur, colère)|Un jeu de cartes;Un fruit;Un devoir",
+"1|À quoi sert une règle de classe ?|À bien vivre ensemble|À embêter les élèves;À faire du bruit;À choisir le gagnant",
+"1|Quel est le drapeau du Québec ?|Le fleurdelisé|L’unifolié;Le drapeau arc-en-ciel;L’Union Jack",
+"1|Respecter quelqu’un, c’est...|Le traiter comme on voudrait être traité|Gagner à tout prix;Avoir toujours le dernier mot;Être le plus fort",
+"1|Pourquoi faut-il protéger la nature ?|Pour que tous puissent y vivre|Pour la salir;Pour qu’elle disparaisse;Ça ne sert à rien",
+"1|Une personne différente de moi doit être...|Respectée|Exclue;Moquée;Ignorée",
+"2|Quelle phrase est la devise du Québec ?|Je me souviens|Vive la liberté;Tous unis;Toujours plus haut",
+"2|Le 24 juin, on célèbre...|La Fête nationale du Québec|Noël;L’Halloween;La Saint-Valentin",
+"2|Dans quelle ville se trouve l’Assemblée nationale du Québec ?|Québec|Montréal;Gatineau;Sherbrooke",
+"2|À quoi sert le vote ?|À choisir ceux qui nous représentent|À gagner un prix;À payer des taxes;À changer de classe",
+"2|Quelle est la seule langue officielle du Québec ?|Le français|L’anglais;L’espagnol;Le mohawk",
+"2|Un stéréotype, c’est...|Une idée toute faite sur un groupe de personnes|Un fait prouvé;Une loi;Un vêtement",
+"2|Tu es témoin d’intimidation. Que fais-tu ?|J’en parle à un adulte de confiance|Je ris avec l’intimidateur;Je ne dis jamais rien;Je filme pour m’amuser",
+"2|Quel mot décrit le fait de s’entraider ?|La solidarité|La rivalité;La jalousie;La triche",
+"2|Une loi, c’est...|Une règle que tout le monde doit suivre dans une société|Un souhait;Un jeu;Une opinion",
+"2|Un droit, c’est...|Quelque chose auquel chaque personne a droit|Une punition;Un secret;Un cadeau de fête",
+"2|Un devoir, c’est...|Une responsabilité qu’on doit respecter|Un droit;Un secret;Un cadeau",
+"2|La diversité, c’est...|La présence de personnes différentes (cultures, âges, idées)|Que tout le monde soit pareil;Un seul groupe;Un jeu vidéo",
+"3|Combien de nations autochtones (Inuit inclus) sont reconnues au Québec ?|11|5;8;20",
+"3|Quelle charte protège les droits et libertés de la personne au Québec ?|La Charte des droits et libertés de la personne|La Charte du hockey;Le Code de la route;La Charte du commerce",
+"3|À quel âge peut-on voter au Québec ?|18 ans|16 ans;21 ans;25 ans",
+"3|Où siègent les députés du Québec ?|À l’Assemblée nationale|Au Sénat;À la Cour suprême;À l’hôtel de ville",
+"3|Qui est le chef du gouvernement du Québec ?|Le premier ministre|Le maire;Le gouverneur général;Le juge en chef",
+"3|Quel est le rôle d’un tribunal ?|Appliquer les lois et régler les conflits|Voter les lois;Gérer les écoles;Choisir le premier ministre",
+"3|La discrimination, c’est...|Traiter quelqu’un moins bien à cause de ce qu’il est|Aider les autres;Respecter l’égalité;Voter à une élection",
+"3|Que signifie la laïcité de l’État ?|L’État est neutre envers les religions|L’État impose une religion;Les religions dirigent l’État;Aucune croyance n’est permise",
+"3|Que signifie le dialogue ?|Un échange où l’on s’écoute pour mieux comprendre|Une dispute;Un discours à sens unique;Un vote",
+"3|Les Inuit du Québec vivent surtout dans quelle région ?|Le Nunavik|La Gaspésie;La Mauricie;L’Estrie",
+"4|Qu’est-ce que l’identité ?|Ce qui définit une personne et la distingue des autres|Une règle de l’école;Une loi;Un impôt",
+"4|La socialisation, c’est...|Le processus par lequel on apprend les façons de vivre d’un groupe|Un jeu en ligne;Une maladie;Un impôt",
+"4|Lequel est un agent de socialisation ?|L’école|Un orage;Un impôt;Une montagne",
+"4|Un espace public, c’est...|Un lieu ou un moyen où l’on peut échanger et débattre|Une chambre privée;Un coffre-fort;Un compte secret",
+"4|L’autonomie, c’est...|Décider et agir par soi-même de façon responsable|Dépendre de tout le monde;Faire n’importe quoi sans limites;Obéir sans réfléchir",
+"4|L’interdépendance, c’est...|Le fait que les personnes ont besoin les unes des autres|Vivre complètement seul;Ne jamais s’influencer;Une compétition",
+"4|La solidarité sociale, c’est...|L’entraide et le soutien dans la société|Le chacun pour soi;Une compétition;Une taxe",
+"4|Dans une démocratie, le pouvoir appartient...|Au peuple|À un seul chef;À l’armée;Seulement aux plus riches",
+"4|L’ordre social, c’est...|Les règles et institutions qui permettent de vivre en société|Le désordre;Une fête;Une classe",
+"4|Pourquoi la liberté d’expression a-t-elle des limites ?|Pour protéger les droits des autres|Elle n’en a pas;Pour punir les gens;Pour décider de tout",
+"4|Un référendum, c’est...|Un vote où l’on répond directement à une question|Une loi;Un tribunal;Une élection scolaire",
+"4|Quels sont les trois ordres de gouvernement au Canada ?|Fédéral, provincial et municipal|Local, mondial et spatial;Royal, civil et militaire;Public, privé et scolaire",
+"4|Un compromis, c’est...|Chaque partie fait un pas vers l’autre pour s’entendre|Imposer sa décision;Refuser de parler;Gagner seul",
+"4|La pensée critique, c’est...|Examiner une information avant de la croire|Croire tout ce qu’on voit;Tout refuser;Copier les autres",
+"4|Pour vérifier une information en ligne, on...|Consulte plusieurs sources fiables|La partage tout de suite;Croit le premier influenceur;Compte les « j’aime »",
+"4|Un préjugé, c’est...|Un jugement fait d’avance, sans connaître la personne|Un résultat d’examen;Une loi;Un compliment",
+"4|En quelle année la Charte de la langue française (loi 101) a-t-elle été adoptée ?|1977|1867;1960;1995",
+"4|En quelle année les Québécoises ont-elles obtenu le droit de vote aux élections provinciales ?|1940|1867;1918;1960",
+"4|Combien de députés compte l’Assemblée nationale du Québec ?|125|75;100;150",
+"5|L’équité consiste à...|Donner à chacun ce dont il a besoin pour être traité justement|Donner exactement la même chose à tous toujours;Punir tout le monde;Favoriser un groupe",
+"5|Qu’est-ce qu’une injustice ?|Une situation où les droits ou l’équité ne sont pas respectés|Une loi;Un droit;Un vote",
+"5|Lequel est une institution de justice ?|Un tribunal|Un restaurant;Un stade;Un cinéma",
+"5|Un mouvement social, c’est...|Une action collective organisée pour défendre une cause|Un voyage organisé;Une fête;Une publicité",
+"5|Lequel est un mouvement social au Québec ?|Le mouvement des femmes (droit de vote, égalité)|Une partie de hockey;Un spectacle;Une boutique",
+"5|Le pouvoir, c’est...|La capacité d’influencer ou de décider pour d’autres|Un objet;Une peur;Un sport",
+"5|Des rapports de pouvoir, ce sont...|Des relations où certains ont plus d’influence que d’autres|Des relations toujours égales;Un contrat;Une taxe",
+"5|Une vision du monde, c’est...|Une façon de comprendre la réalité selon ses valeurs et croyances|Un instrument optique;Une carte routière;Un sondage",
+"5|Une valeur, c’est...|Ce qui est important pour une personne ou un groupe (ex. justice)|Un prix;Un objet;Un secret",
+"5|L’humanisme place au centre...|L’être humain et sa dignité|Une religion obligatoire;Les machines;Le profit seulement",
+"5|La quête de sens, c’est...|La recherche de réponses à « Qu’est-ce qui compte dans ma vie ? »|La recherche d’un emploi;La recherche d’un mot;Un jeu",
+"5|Un biais cognitif, c’est...|Une tendance à penser de façon déformée|Un instrument de mesure;Une loi;Un trait de crayon",
+"5|Lequel est un droit protégé par la Charte québécoise ?|Le droit à l’égalité sans discrimination|Le droit de ne pas respecter les lois;Le droit de tout posséder gratuitement;Le droit de se faire justice soi-même",
+"5|Dans une relation intime, le consentement doit être...|Libre, clair et donné volontairement|Obtenu en insistant;Supposé d’avance;Donné une fois pour toutes",
+"5|Partager sans permission une photo intime de quelqu’un est...|Illégal et très grave|Un simple jeu;Permis si c’est un ami;Sans conséquence",
+"5|Avant de publier la photo d’une autre personne, tu dois...|Lui demander son accord|Rien : c’est public;La publier vite;La modifier",
+"5|Un exemple de bienveillance :|Écouter avec empathie et offrir de l’aide|Se moquer discrètement;Ignorer la personne;La critiquer",
+"5|Dans une démocratie, comment contester pacifiquement une décision ?|Par une pétition ou une manifestation pacifique|Par la violence;Par des menaces;En ignorant la loi",
+"5|Dans une démocratie, les droits des minorités sont...|Protégés même si la majorité décide autrement|Ignorés;Abolis;Réservés à la majorité",
+"5|Les rébellions des Patriotes ont eu lieu en...|1837-1838|1608;1867;1970",
+"5|La Révolution tranquille a transformé le Québec dans les années...|1960|1860;1760;1990",
+"5|La Déclaration universelle des droits de l’homme a été adoptée en...|1948|1867;1989;2005"
+].join('\n'));
+(function(){var f=sxOne;sxOne=function(sub,t){
+ if(sub!=='ccq')return f(sub,t);
+ t=t||sxTier();
+ for(var i=0;i<12;i++){var q=null;try{q=sxFromBank(SX_CCQ,'ccq',t)}catch(e){q=null}
+  if(q&&q.q&&q.c&&q.c.length>=2&&q.c.indexOf(String(q.a))>=0&&new Set(q.c).size===q.c.length)return q}
+ return null}})();
+PLSUB.ccq=['🏛️ CCQ',function(){var q=sxOne('ccq');return {q:q.q,a:q.a,c:q.c,sub:'ccq',w:''}}];
+
+/* ---------- Notes par niveau ---------- */
+var CCQ_N={
+p:{n:'Primaire (1re à 6e année)',t:[
+ ['Conscience de soi et identité','Apprendre à se connaître : mes émotions, mes goûts, mes forces, ce qui me rend unique et ce qui me relie aux autres.'],
+ ['Relations entre humains et environnement','Prendre soin de la nature, des animaux et de son milieu ; comprendre que nos choix ont des effets sur les autres et sur la planète.'],
+ ['Relations entre humains','Vivre ensemble : respect, écoute, entraide, résolution des conflits, règles communes, diversité des familles et des cultures.'],
+ ['Quête de sens','Se poser de grandes questions (qu’est-ce qui est important ? pourquoi ?), découvrir des traditions, des histoires et des façons de penser.']]},
+1:{n:'Secondaire 1',t:[
+ ['Identités et appartenances',[['Identité','Ce qui définit une personne (valeurs, goûts, origines, rôles) et la distingue des autres.'],['Socialisation','Processus par lequel on apprend les façons de vivre de sa société (famille, école, amis, médias).'],['Appartenance','Sentiment de faire partie d’un groupe.']]],
+ ['Vie collective et espace public',[['Espace public','Lieux ou moyens où l’on échange et débat (parcs, médias, réseaux sociaux).'],['Dynamiques de groupe','Façons dont les membres d’un groupe s’influencent, coopèrent ou s’opposent.'],['Règles communes','Ententes qui permettent de vivre ensemble.']]]]},
+2:{n:'Secondaire 2',t:[
+ ['Autonomie et interdépendance',[['Autonomie','Décider et agir par soi-même de façon responsable.'],['Interdépendance','Les personnes ont besoin les unes des autres.'],['Solidarité sociale','Entraide et soutien dans la société, surtout envers les personnes vulnérables.']]],
+ ['Démocratie et ordre social',[['Démocratie','Régime où le pouvoir appartient au peuple (vote, débat, représentants).'],['Ordre social','Règles, lois et institutions qui permettent de vivre en société.'],['Droits et devoirs','Chaque personne a des droits et aussi des responsabilités envers les autres.']]]]},
+3:{n:'Secondaire 3',t:[['Pas de cours CCQ en sec 3','Selon le programme, le cours CCQ est donné en 1re, 2e, 4e et 5e secondaire. Certains thèmes (comme l’éducation à la sexualité) sont tout de même abordés autrement. Regarde les autres niveaux pour réviser !']]},
+4:{n:'Secondaire 4',t:[
+ ['Relations et bienveillance',[['Communication numérique','Échanger en ligne avec respect : demander l’accord avant de publier, penser aux conséquences, protéger sa vie privée.'],['Expériences intimes positives','Relations amoureuses et sexuelles saines : respect, consentement libre et clair, communication.'],['Pratiques de bienveillance','Gestes d’écoute, d’empathie et d’aide envers les autres.']]],
+ ['Justice et droit',[['Justice','Traiter chacun de façon équitable, selon des règles reconnues.'],['Injustice','Situation où les droits ou l’équité ne sont pas respectés.'],['Institutions','Organismes comme les tribunaux, la Commission des droits de la personne et le Protecteur du citoyen.']]]]},
+5:{n:'Secondaire 5',t:[
+ ['Quête de sens et visions du monde',[['Vision du monde','Façon de comprendre la réalité selon ses valeurs, croyances et culture.'],['Valeurs et croyances','Ce qui compte pour une personne ou un groupe ; ce qu’on tient pour vrai.'],['Humanisme, religions, spiritualités','Différentes réponses aux grandes questions de la vie.']]],
+ ['Groupes sociaux et rapports de pouvoir',[['Pouvoir','Capacité d’influencer ou de décider pour d’autres.'],['Rapports de pouvoir','Relations où certains groupes ont plus d’influence que d’autres.'],['Mouvement social','Action collective pour défendre une cause ou changer la société (ex. mouvement des femmes, syndicats, mouvements étudiants).']]]]}
+};
+function ccqKey(){var g=lvPri(),n=lvNum();return g?'p':n?String(n):'5'}
+function ccqNotes(k){
+ var host=document.getElementById('ccqnbody');if(!host)return;k=k||ccqKey();
+ var sel=document.getElementById('ccqnsel');if(sel)sel.value=k;
+ var d=CCQ_N[k],h='';
+ d.t.forEach(function(th){
+  h+='<div class="card"><b style="font-size:16px">'+esc(th[0])+'</b>';
+  if(typeof th[1]==='string')h+='<p style="margin:6px 0 0">'+esc(th[1])+'</p>';
+  else th[1].forEach(function(c){h+='<p style="margin:8px 0 0"><b>'+esc(c[0])+'</b> — '+esc(c[1])+'</p>'});
+  h+='</div>'});
+ host.innerHTML=h}
+function ccqNotesInit(){var s=document.getElementById('ccqnsel');if(s&&!s.options.length){s.innerHTML=Object.keys(CCQ_N).map(function(k){return '<option value="'+k+'">'+CCQ_N[k].n+'</option>'}).join('')}ccqNotes()}
+
+/* ---------- Quiz CCQ (adapté au niveau) ---------- */
+var CQ={q:[],done:{},sc:0};
+function ccqQuizStart(){
+ var t=sxTier();CQ.q=sxGen('ccq',8,t);CQ.done={};CQ.sc=0;
+ var a=document.getElementById('ccqqarea');if(!a)return;
+ var h='<p class="mu" style="margin:0 0 6px">🏛️ CCQ · '+CQ.q.length+' questions · niveau : <b>'+esc(sxTierName())+'</b></p>';
+ CQ.q.forEach(function(q,i){
+  h+='<div style="border-bottom:1px solid var(--bd,#e5e7eb);padding:8px 0"><div><b>'+(i+1)+'.</b> '+esc(q.q)+'</div><div id="cqo'+i+'" style="margin-top:6px;display:flex;flex-wrap:wrap;gap:6px">'
+  +q.c.map(function(o,j){return '<button class="b o" style="padding:6px 12px" onclick="ccqAns('+i+','+j+')">'+esc(o)+'</button>'}).join('')+'</div><div id="cqf'+i+'" style="margin-top:4px;min-height:18px"></div></div>'});
+ h+='<p id="cqsc" style="font-weight:700;margin:10px 0 4px">Score : 0 / '+CQ.q.length+'</p><div class="row"><button class="b g" onclick="ccqQuizStart()">🔄 Nouvelles questions</button></div>';
+ a.innerHTML=h}
+function ccqAns(i,j){
+ if(CQ.done[i]!==undefined)return;var q=CQ.q[i],ok=q.c[j]===q.a;CQ.done[i]=ok?1:0;
+ var box=document.getElementById('cqo'+i);
+ Array.prototype.forEach.call(box.children,function(b,k){b.disabled=true;if(q.c[k]===q.a){b.className='b g'}else if(k===j){b.className='b';b.style.background='#dc2626';b.style.color='#fff'}});
+ document.getElementById('cqf'+i).innerHTML=ok?'✅ <b>Bravo !</b>':'❌ <b>Pas tout à fait.</b> La bonne réponse : <b>'+esc(q.a)+'</b>';
+ if(ok){CQ.sc++;try{var r=plDayRec();r.q++;r.ok++;PL.stats.exo=(PL.stats.exo||0)+1;PL.stats.xp+=1;plSave();plBadges()}catch(e){}}
+ else{try{var r2=plDayRec();r2.q++;plSave()}catch(e){}}
+ var n=Object.keys(CQ.done).length;
+ document.getElementById('cqsc').textContent='Score : '+CQ.sc+' / '+CQ.q.length+(n===CQ.q.length?(CQ.sc===CQ.q.length?' 🏆 Parfait !':CQ.sc>=CQ.q.length*0.7?' 👏 Très bien !':' 💪 Continue !'):'')}
+(function(){var g0=go;go=function(id){var r=g0.apply(this,arguments);try{if(id==='ccqnotes')ccqNotesInit();if(id==='ccqquiz')ccqQuizStart();if(id==='ccqrap')renderR('ccqrap')}catch(e){}return r}})();
 
 </script>
 <script>
@@ -6562,7 +6744,7 @@ function sxTierName(){var g=lvPri(),n=lvNum();return g?(g+(g===1?'re':'e')+' ann
 function sxHome(){
  var c=sxCard();if(!c)return;
  c.innerHTML='<b>📚 Exercices par matière</b><p class="mu" style="margin:4px 0 8px">Comme en math : des questions qui s’adaptent à ton niveau (<b>'+esc(sxTierName())+'</b>). Choisis une matière :</p>'
- +'<div class="chips" style="margin-bottom:8px">'+['fr','en','hg','sci','mix'].map(function(k){return '<button class="chip" onclick="sxStart(\''+k+'\')">'+(k==='mix'?'🎲 Mélange':SXNAME[k])+'</button>'}).join('')+'</div>'
+ +'<div class="chips" style="margin-bottom:8px">'+['fr','en','hg','sci','ccq','mix'].map(function(k){return '<button class="chip" onclick="sxStart(\''+k+'\')">'+(k==='mix'?'🎲 Mélange':SXNAME[k])+'</button>'}).join('')+'</div>'
  +'<div id="sxarea"></div>'}
 function sxStart(sub,n){
  var c=sxCard();if(!c)return;if(!document.getElementById('sxarea'))sxHome();
@@ -6589,7 +6771,7 @@ function sxShow(){SXS.q.forEach(function(q,i){if(SXS.done[i]===undefined){var bo
 (function(){
  var gw=go;go=function(id){var r=gw.apply(this,arguments);if(id==='corr'){try{sxHome()}catch(e){}}return r};
  /* le Mode examen et les jeux utilisent maintenant ces questions adaptées au niveau */
- ['fr','en','hg','sci'].forEach(function(k){var f=PLSUB[k][1];PLSUB[k][1]=function(){var q=sxOne(k);if(!q)return f();return {q:q.q,a:q.a,c:q.c,sub:k,w:''}}});
+ ['fr','en','hg','sci','ccq'].forEach(function(k){var f=PLSUB[k][1];PLSUB[k][1]=function(){var q=sxOne(k);if(!q)return f();return {q:q.q,a:q.a,c:q.c,sub:k,w:''}}});
 })();
 
 </script>
@@ -6600,7 +6782,7 @@ function plcCardOf(q){return q.card?{f:q.card[0],b:q.card[1]}:{f:q.q.replace(/^C
 function plcFresh(sub,n){
  var t=sxTier(),out=[],seen={},guard=0;
  PL.cards.forEach(function(c){seen[c.f.toLowerCase()]=1});
- while(out.length<n&&guard++<n*15){var s=sub==='mix'?['fr','en','hg','sci'][sxR(4)]:sub,q=sxOne(s,t);if(!q)continue;var c=plcCardOf(q);if(!c.f||!c.b||seen[c.f.toLowerCase()])continue;seen[c.f.toLowerCase()]=1;out.push({f:c.f,b:c.b,box:0,due:plDay(),tmp:1})}
+ while(out.length<n&&guard++<n*15){var s=sub==='mix'?['fr','en','hg','sci','ccq'][sxR(5)]:sub,q=sxOne(s,t);if(!q)continue;var c=plcCardOf(q);if(!c.f||!c.b||seen[c.f.toLowerCase()])continue;seen[c.f.toLowerCase()]=1;out.push({f:c.f,b:c.b,box:0,due:plDay(),tmp:1})}
  return out}
 function plcGen(sub,n){var L=plcFresh(sub,n||10),k=0;L.forEach(function(c){if(plAddCard(c.f,c.b))k++});plToast('🎲 '+k+' nouvelle(s) carte(s) ajoutée(s) pour ton niveau');PLR.plcards()}
 function plcRandom(sub){
@@ -6620,9 +6802,68 @@ PLR.plcards=function(){
  var host=$p('plcards');if(!host||host.querySelector('#plcgen'))return;
  var d=document.createElement('div');d.id='plcgen';d.className='card';
  d.innerHTML='<b>🎲 Cartes au hasard</b><p class="mu" style="margin:4px 0 8px">À chaque fois, de nouvelles cartes différentes, adaptées à ton niveau (<b>'+esc(sxTierName())+'</b>).</p>'
-  +'<div class="chips" style="margin-bottom:6px">'+['fr','en','hg','sci','mix'].map(function(k){return '<button class="chip" onclick="plcRandom(\''+k+'\')">'+(k==='mix'?'🎲 Mélange':SXNAME[k])+'</button>'}).join('')+'</div>'
-  +'<small class="mu">Ajouter 10 nouvelles cartes à mon paquet :</small><div class="chips" style="margin-top:4px">'+['fr','en','hg','sci','mix'].map(function(k){return '<button class="chip" onclick="plcGen(\''+k+'\')">➕ '+(k==='mix'?'Mélange':SXNAME[k].replace(/^\S+\s/,''))+'</button>'}).join('')+'</div>';
+  +'<div class="chips" style="margin-bottom:6px">'+['fr','en','hg','sci','ccq','mix'].map(function(k){return '<button class="chip" onclick="plcRandom(\''+k+'\')">'+(k==='mix'?'🎲 Mélange':SXNAME[k])+'</button>'}).join('')+'</div>'
+  +'<small class="mu">Ajouter 10 nouvelles cartes à mon paquet :</small><div class="chips" style="margin-top:4px">'+['fr','en','hg','sci','ccq','mix'].map(function(k){return '<button class="chip" onclick="plcGen(\''+k+'\')">➕ '+(k==='mix'?'Mélange':SXNAME[k].replace(/^\S+\s/,''))+'</button>'}).join('')+'</div>';
  var first=host.querySelector('.card');if(first&&first.nextSibling)host.insertBefore(d,first.nextSibling);else host.appendChild(d)};
+
+</script>
+<script>
+/* ======== Page Présentation + confettis (v.8.1) ======== */
+function cfBoom(){
+ try{var c=document.createElement('canvas');c.style.cssText='position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:9999';
+ c.width=innerWidth;c.height=innerHeight;document.body.appendChild(c);var x=c.getContext('2d'),cols=['#f59e0b','#10b981','#3b82f6','#ec4899','#8b5cf6','#ef4444'],P=[];
+ for(var i=0;i<120;i++)P.push({x:c.width/2,y:c.height*0.35,vx:(Math.random()-.5)*14,vy:-Math.random()*13-3,s:5+Math.random()*6,c:cols[i%6],r:Math.random()*6});
+ var n=0;(function f(){x.clearRect(0,0,c.width,c.height);P.forEach(function(p){p.x+=p.vx;p.y+=p.vy;p.vy+=.35;p.r+=.2;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/3,p.s,p.s*.6);x.restore()});
+  if(++n<110)requestAnimationFrame(f);else c.remove()})()}catch(e){}}
+(function(){
+ var a=ccqAns;ccqAns=function(i,j){a(i,j);if(CQ.q.length&&Object.keys(CQ.done).length===CQ.q.length&&CQ.sc===CQ.q.length)cfBoom()};
+ var s=sxAns;sxAns=function(i,j){s(i,j);if(SXS.q.length&&Object.keys(SXS.done).length===SXS.q.length&&SXS.sc===SXS.q.length)cfBoom()};
+})();
+function demoCount(){var n=0;['SX_HOM','SX_PLU','SX_SYN','SX_ANT','SX_ORT','SX_EN1','SX_ENG','SX_HG','SX_CAN','SX_SCI','SX_CCQ'].forEach(function(k){try{var v=window[k]||eval(k);if(v&&v.length)n+=v.length}catch(e){}});return n}
+function demoGo(){
+ var h=document.getElementById('demobody');if(!h)return;
+ var stats=[['6','matières'],['11','niveaux (1re année à sec 5)'],[demoCount()+'+','questions et exercices'],['0 $','gratuit, sans pub']];
+ var feats=[
+ ['🏛️','CCQ','Notes par niveau, quiz adapté et rappels pour Culture et citoyenneté québécoise.',"go('ccqhome')"],
+ ['🧮','Math','Calculatrice, caisse enregistreuse avec taxes et rabais, mesures, exercices.',"go('home')"],
+ ['📚','Français','Lecture, écriture, dictionnaire et verbes conjugués.',"go('fhome')"],
+ ['🌍','Histoire et Géo','Frise, carte du monde, quiz de capitales.',"go('hghome')"],
+ ['🤖','Mini-Max','Un assistant intégré : calculs, conversions, synonymes, météo, plan de révision.',"go('ia','math')"],
+ ['⭐','Outils+','Cartes mémoire, mode examen chronométré, calendrier d’examens, badges et défis.',"go('plus')"]];
+ h.innerHTML='<div class="card" style="text-align:center"><div style="font-size:44px">🎓</div><b style="font-size:22px">ÉtudiMax+</b><p style="margin:6px 0 0">L’application d’étude qui s’adapte à <b>ton niveau</b>.</p><small class="mu">Créée par Nohlan Keller</small></div>'
+ +'<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr))">'+stats.map(function(s){return '<div class="card" style="text-align:center;margin:0"><b style="font-size:26px">'+s[0]+'</b><br><small class="mu">'+s[1]+'</small></div>'}).join('')+'</div>'
+ +'<div class="card" style="margin-top:12px"><b>✨ Ce qu’on peut faire</b></div><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">'
+ +feats.map(function(f){return '<div class="card" style="margin:0"><div style="font-size:30px">'+f[0]+'</div><b>'+f[1]+'</b><p class="mu" style="margin:4px 0 8px">'+f[2]+'</p><button class="b g" onclick="'+f[3]+'">Essayer</button></div>'}).join('')+'</div>'
+ +'<div class="card" style="margin-top:12px;text-align:center"><b>🎯 Essai en direct</b><p class="mu" style="margin:4px 0 8px">Un quiz CCQ de 8 questions qui s’ajuste au niveau choisi. Un score parfait déclenche une surprise ! 🎉</p><button class="b g" style="padding:12px 20px;font-size:16px" onclick="go(\'ccqquiz\')">▶ Lancer le quiz CCQ</button> <button class="b o" onclick="cfBoom()">🎉</button></div>'
+ +'<div class="card mu" style="text-align:center">Les niveaux et les questions sont des estimations du programme : l’enseignant(e) a le dernier mot.</div>'}
+(function(){var g0=go;go=function(id){var r=g0.apply(this,arguments);try{if(id==='demo')demoGo()}catch(e){}return r}})();
+
+</script>
+<script>
+/* ======== Température dans la bannière, à côté du logo ======== */
+function wxHead(w,msg){
+ var e=document.getElementById('wxhead');if(!e)return;
+ if(w){var k=(typeof WX_CODES!=='undefined'&&WX_CODES[w.code])||['🌡️','—'];e.textContent=k[0]+' '+Math.round(w.t)+'°';e.title=k[1]+' · ressenti '+Math.round(w.fl)+' °C'}
+ else{e.textContent='🌡️ Météo';e.title=msg||'Voir la température'}}
+(function(){
+ var r0=wxRender;wxRender=function(msg,loc,w){r0.apply(this,arguments);try{if(!msg&&w)wxHead(w);else if(msg&&/Pas d’Internet/.test(msg)&&!document.getElementById('wxhead').dataset.has)wxHead(null,msg);else if(msg&&/Touche le bouton/.test(msg))wxHead(null,msg)}catch(e){}};
+ var r1=wxRender;
+ var h=document.getElementById('wxhead');if(h){h.onclick=function(ev){ev.stopPropagation();wxPop()}}
+ document.addEventListener('click',function(e){var p=document.getElementById('wxpop');if(p&&!p.contains(e.target)&&e.target.id!=='wxhead')wxPopClose()});
+ try{wxLoad()}catch(e){}
+})();
+
+function wxPopClose(){var p=document.getElementById('wxpop');if(p)p.remove()}
+function wxPop(){
+ if(document.getElementById('wxpop')){wxPopClose();return}
+ var c=document.getElementById('wxcard'),p=document.createElement('div');p.id='wxpop';
+ p.style.cssText='position:fixed;top:64px;left:10px;right:10px;max-width:430px;z-index:9000;background:var(--card,#fff);color:var(--tx,#0f172a);border-radius:16px;padding:14px;box-shadow:0 12px 40px rgba(0,0,0,.35);border:1px solid rgba(0,0,0,.1)';
+ var inner=c?c.innerHTML:'';
+ inner=inner.replace(/onclick="wxCity\(\)"/g,'onclick="wxPopClose();go(\'home\');wxCity()"').replace(/onclick="wxStart\(\)"/g,'onclick="wxStart();setTimeout(wxPopClose,50)"');
+ p.innerHTML='<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><b>🌡️ Météo</b><button type="button" class="b o" style="padding:2px 10px" onclick="wxPopClose()" aria-label="Fermer">✕</button></div>'+(inner||'<p class="mu">Touche « Voir la météo chez moi ».</p>')+'<p class="mu" style="margin:8px 0 0;font-size:12px">Données : Open-Meteo. Il faut Internet.</p>';
+ document.body.appendChild(p);
+ if(!window.WXNOW&&!wxGetLoc()){}
+}
 
 </script>
 <script>
@@ -6638,6 +6879,7 @@ function mxLetters(i){return 'ABCD'[i]}
 function mxSubj(n){
  if(/\b(francais|grammaire|conjugaison|orthographe|vocabulaire|dictee)\b/.test(n))return 'fr';
  if(/\b(anglais|english|verbes? irreguliers?)\b/.test(n))return 'en';
+ if(/\b(ccq|citoyennete|ethique|culture et citoyennete|vivre.ensemble)\b/.test(n))return 'ccq';
  if(/\b(histoire|geo|geographie|capitales?|canada|quebec)\b/.test(n))return 'hg';
  if(/\b(sciences?|chimie|physique|biologie|techno)\b/.test(n))return 'sci';
  if(/\b(melange|tout|toutes? les matieres)\b/.test(n))return 'mix';
@@ -6647,7 +6889,7 @@ function mxExoSubj(q,n){
  if(/\b(math|maths|mathematiques|calcul|addition|fraction|equation|pourcent)/.test(n))return null;
  var s=mxSubj(n);if(!s)return null;
  var m=n.match(/\b(\d{1,2})\b/),k=m?Math.max(3,Math.min(15,+m[1])):6,t=sxTier(),L=sxGen(s,k,t);if(!L.length)return null;
- var names={fr:'français',en:'anglais',hg:'histoire et géographie',sci:'sciences',mix:'matières mélangées'},ans=[];
+ var names={fr:'français',en:'anglais',hg:'histoire et géographie',sci:'sciences',ccq:'culture et citoyenneté québécoise (CCQ)',mix:'matières mélangées'},ans=[];
  var out='**✏️ '+L.length+' questions — '+names[s]+' ('+sxTierName()+')**\n\n';
  L.forEach(function(x,i){var ci=x.c.indexOf(x.a);ans.push((i+1)+'-'+mxLetters(ci));out+=(i+1)+'. '+x.q+'\n'+x.c.map(function(o,j){return '   '+mxLetters(j)+') '+o}).join('\n')+'\n\n'});
  out+='💪 Essaie d’abord, puis regarde les réponses :\n\n👀 **Réponses :** '+ans.join(' · ')+'\n\n(Tu peux aussi t’exercer avec correction automatique dans ✏️ Exercices → « Exercices par matière ».)';
@@ -6806,9 +7048,9 @@ getFullSource=function(){
 <script>
 
 /* ======== Codes cadeaux (v.7.8) : +XP et titres secrets ======== */
-var CD_TAB=[["f544997212|f-1130507451", "xp", 50, "", ""], ["f-83285124|f2086743589", "xp", 100, "", ""], ["f1489641482|f-2009366541", "xp", 300, "", ""], ["f218551833|f1771534946", "xp", 500, "", ""], ["f727277591|f93396576", "xp+t", 25, "🦊", "Renard rusé"], ["f-936678449|f1414773848", "t", 0, "🐉", "Légende secrète"], ["f1572114445|f-567446954", "xp+t", 150, "🧠", "Génie en herbe"], ["f218802309|f-2112010930", "xp+t", 200, "⭐", "Max Ultime"], ["f-1550483725|f389145148", "xp+t", 100, "🎄", "Esprit des Fêtes"], ["f338657894|f1580916623", "xp+t", 75, "💡", "Cerveau en feu"], ["f1661869398|f-1702622785", "xp+t", 500, "👑", "Le Créateur"], ["f194338326|f-885796865", "t", 0, "🐲", "Dompteur de dragons"], ["f-886063737|f-922951536", "xp", 150, "", ""]];
+var CD_TAB=[["536c39a2122a1516c993b0f95bf06f7d254b2deca023a5d6c90450adb35d2ebd", "xp", 50, "", ""], ["dc37d10e96db76d316f4398b6f0d578b349abc933048f7b1c82d4299cf5893a2", "xp", 100, "", ""], ["6202d8c5417e1183c776ffbcd8ea67d600ef5145de32d7af12fedea756706db3", "xp", 300, "", ""], ["bdc2ec2a9933dfebcb0f1f3b56e60f6a05ee94698dec2cd5efd72ecbc6cc3c18", "xp", 500, "", ""], ["f05fa599286cd2976c49539b9d6b8f49d03eb571fb97feda51401a683f02a66c", "xp+t", 25, "🦊", "Renard rusé"], ["a06d39fd58987441a762778ee918bc5245ec281306974ef8945a5e44b714d0d2", "t", 0, "🐉", "Légende secrète"], ["97199e56e6414974f60426ae186ac3649a479f3ab253e0e2ddbe34ac7835f986", "xp+t", 150, "🧠", "Génie en herbe"], ["97816d62551db6daf0768face8eef8ec4e1a41c7dda48ba651fbf55772411444", "xp+t", 200, "⭐", "Max Ultime"], ["28764b2238f96d167b4f94d468ebff764be5026e280dee374402a5fe3bd2cfa6", "xp+t", 100, "🎄", "Esprit des Fêtes"], ["c8fdc55c1971eea47960ad38bf2d52142e51f949731bb9bf8c6e7deacb6d4037", "xp+t", 75, "💡", "Cerveau en feu"], ["3caec2a0730b2e506a6b9ae5f68a10d09b6bb553ec5195f31f7ae3600bdb99e7", "xp+t", 500, "👑", "Le Créateur"], ["96aede9ab95a6c2d26ac1e963ce113a9fa7036ffe6d08d4635e7045eb0937da1", "t", 0, "🐲", "Dompteur de dragons"], ["f061e0f05e857d15036ae5bab639dab9b0fc20c71fe2e0694d4bbfc6326dbb89", "xp", 150, "", ""]];
 var CDK='etudimax_codes_used';
-function cdHash(c){c=String(c||'').toLowerCase().replace(/[^a-z0-9]/g,'');return hxSync('e7:'+c)+'|'+hxSync(c+':mx')}
+function cdHash(c){return slowHash(codeNorm(c))}
 function cdUsed(){try{return JSON.parse(localStorage.getItem(CDK)||'{}')||{}}catch(e){return {}}}
 function cdRedeem(){
  var i=document.getElementById('plcode'),m=document.getElementById('plcmsg');if(!i)return;
@@ -6836,6 +7078,33 @@ PLR.plbadges=function(){
   +'<div class="row"><input id="plcode" placeholder="Ton code" autocomplete="off" autocapitalize="characters" spellcheck="false" style="flex:1" onkeydown="if(event.key===\'Enter\')cdRedeem()"><button class="b g" onclick="cdRedeem()">Valider</button></div><p id="plcmsg" style="min-height:20px;margin:6px 0 0;font-weight:600"></p>'
   +(sec.length?'<b style="display:block;margin-top:6px">🔒 Mes titres secrets</b><div class="chips" style="margin-top:6px">'+sec.map(function(s,k){return '<button class="chip" onclick="plPickS('+k+')">'+esc(s.e+' '+s.t)+(PL.stats.tb==='sec:'+k?' ✔':'')+'</button>'}).join('')+'</div>':'');
  var first=host.querySelector('.card');if(first)host.insertBefore(d,first);else host.appendChild(d)};
+
+</script>
+<script>
+
+/* ======== Version PRIVÉE : visionneuse du code source (code keller, puis 2e code) ======== */
+var SRCST=0,SRC_H1="ee23ca3ea96b663ebfb6a48b8c48ad16048ba145e151d998da56173e258e64d7",SRC_H2="7a5e940a9df7004483db4fbc84758a946f4457026eb0da942e969ef7d99b6113";
+function srcUi(st){
+ SRCST=st;var a=document.getElementById('srcauth');if(!a)return;
+ var p=a.querySelector('p.mu'),inp=document.getElementById('srccode'),bw=inp.nextElementSibling,ch=document.getElementById('srcchoice');
+ if(!ch){ch=document.createElement('div');ch.id='srcchoice';ch.style.cssText='display:none;margin:8px 0';ch.innerHTML='<p class="mu" style="margin:0 0 10px">✅ Code accepté. Que veux-tu faire ?</p><button type="button" class="b g" style="margin:4px" onclick="srcUi(2)">📄 Code source</button><button type="button" class="b o" style="margin:4px" onclick="closeSrc()">✕ Annuler</button>';a.insertBefore(ch,inp)}
+ ch.style.display=st===1?'block':'none';
+ p.style.display=st===1?'none':'';inp.style.display=bw.style.display=st===1?'none':'';
+ p.textContent=st===2?'Entre le deuxième code pour voir le code source :':'Entre le code pour continuer :';
+ inp.value='';document.getElementById('srcerr').textContent='';
+ if(st!==1)setTimeout(function(){inp.focus()},50)}
+var __openSrcP=openSrc;
+openSrc=function(){__openSrcP();srcUi(0)};
+checkSrcCode=function(){
+ var inp=document.getElementById('srccode'),er=document.getElementById('srcerr'),v=codeNorm(inp.value);er.textContent='Vérification…';
+ setTimeout(function(){var h=slowHash(v);er.textContent='';
+  if(SRCST===0){if(h===SRC_H1)srcUi(1);else{er.textContent='Code incorrect.';inp.value=''}return}
+  if(SRCST===2){
+   if(h===SRC_H2){document.getElementById('srcauth').style.display='none';document.getElementById('srctxt').value=getFullSource();document.getElementById('srcmsg').textContent='';
+    var s1=document.getElementById('srcsearch');if(s1)s1.value='';var s2=document.getElementById('srccount');if(s2)s2.textContent='';
+    SRC_MATCHES=[];SRC_IDX=-1;document.getElementById('srcview').style.display='block';srcUi(0)}
+   else{er.textContent='Code incorrect.';inp.value=''}}},30)};
+(function(){var b=document.querySelector('.pc-only button');if(b)b.innerHTML='&lt;/&gt; Code'})();
 
 </script>
 </body></html>
